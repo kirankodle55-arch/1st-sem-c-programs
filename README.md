@@ -5,14 +5,10 @@ HERE THEY ARE ,ALL THE PRACTICE PROGRAMS FROM 1ST SEM E.C.E ENGINEERING
 
 2.SIMPLE CALCULATOR USING SWITCH STATEMENTS.c
 
-
 3.VOWEL AND CONSONENT ANALYZER.c
-
 
 4.area_of_triangle_(heron's_theorem)
 
-
 5.largest_of_three_numbers.c
-
 
 6.leap_year_detection.c
