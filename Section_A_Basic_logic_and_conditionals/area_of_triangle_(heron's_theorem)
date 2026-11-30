@@ -1,4 +1,4 @@
-//heron's theorem area of triangle
+//heron's theorem area of triangle 
 
 #include<stdio.h>
 #include<math.h>
