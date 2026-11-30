@@ -1,7 +1,7 @@
 //writing a c program that reads the voltage at an adc input( in volts)and displays the signal level as follows
 //less than 1.0v:low
 //above 3.5 up to 5.0 v:high
-//1.0 to 3.5 v:mediu
+//1.0 to 3.5 v:medium
 //display "invalid input " for a negative value or a value above 5.0v
 
 
