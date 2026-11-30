@@ -1,4 +1,4 @@
-//vowel and consonent analyzer
+//vowel and consonent analyzer 
 
 #include<stdio.h>    //linker section
 
