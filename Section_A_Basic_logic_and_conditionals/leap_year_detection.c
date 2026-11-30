@@ -1,4 +1,4 @@
-//leap year detection
+//leap year detection using if else statements
 
 #include<stdio.h>
 
