@@ -10,3 +10,7 @@ all the (,,.1) numbered are code files and (,,.2) are output picture files;
 
 ### 4. Prime Number Check
 ![Prime Number Output](4.2_prime_number_check_output.png)
+
+
+### 5. Sum of Digits
+![Sum of Digits Output](5.2_sum_of_digits_output.png)
