@@ -7,3 +7,6 @@ all the (,,.1) numbered are code files and (,,.2) are output picture files;
 ![output_dec1.png](2.2_variable_swap_using_operator_output.jpg)
 
 ![output_dec2.png](3.2_variable_swap_bitwise_operator_output.jpg)
+
+### 4. Prime Number Check
+![Prime Number Output](4.2_prime_number_check_output.jpg)
