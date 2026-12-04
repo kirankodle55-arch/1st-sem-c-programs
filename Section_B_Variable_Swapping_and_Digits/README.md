@@ -14,3 +14,6 @@ all the (,,.1) numbered are code files and (,,.2) are output picture files;
 
 ### 5. Sum of Digits
 ![Sum of Digits Output](5.2_sum_of_digits_output.png)
+
+### 6. Reverse of a Number and Palindrome Check
+![Reverse and Palindrome Output](6.2_reverse_and_palindrome_output.png)
