@@ -19,3 +19,6 @@ all the (,,.1) numbered are code files and (,,.2) are output picture files;
 
 ### 6.6. Reverse of a Number and Palindrome Check
 ![Reverse and Palindrome Output](6.2_reverse_and_palindrome_output.png)
+
+### 7. Decimal to Binary Conversion
+![Decimal to Binary Output](7.2_decimal_to_binary_output.png)
