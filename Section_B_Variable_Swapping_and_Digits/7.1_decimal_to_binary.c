@@ -3,7 +3,7 @@ int main()
 {
     
     int number, original, remainder;
-    long long binary = 0, place = 1
+    long long binary = 0, place = 1;
 
   
     printf("Enter a positive decimal integer: ");
