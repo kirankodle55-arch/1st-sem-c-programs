@@ -7,7 +7,7 @@ int main() {
     printf("Enter a positive decimal integer: ");
     scanf("%d", &number);
 
-    original = number
+    original = number;
 
     while (number > 0) {
         remainder = number % 2;              // Get binary bit (0 or 1)
