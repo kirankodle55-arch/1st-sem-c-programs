@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int rows, i, space, star;
+    int rows, i, space, star
 
     printf("Enter number of rows: ");
     scanf("%d", &rows);
