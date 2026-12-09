@@ -5,3 +5,6 @@
 
 ### 2. Inverted Right-Angled Star Triangle
 ![Inverted Right-Angled Star Triangle Output](2.2_inverted_star_triangle_output.png)
+
+### 3. Centered Pyramid Pattern
+![Centered Pyramid Output](3.2_centered_pyramid_output.png)
