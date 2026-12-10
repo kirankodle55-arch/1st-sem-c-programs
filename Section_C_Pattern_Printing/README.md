@@ -8,3 +8,6 @@
 
 ### 3. Centered Pyramid Pattern
 ![Centered Pyramid Output](3.2_centered_pyramid_output.png)
+
+### 4. Number Triangle (Floyd's Triangle)
+![Number Triangle Output](4.2_number_triangle_output.png)
