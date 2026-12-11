@@ -11,3 +11,6 @@
 
 ### 4. Number Triangle (Floyd's Triangle)
 ![Number Triangle Output](4.2_number_triangle_output.png)
+
+### 5. Diamond Star Pattern
+![Diamond Star Pattern Output](5.2_diamond_pattern_output.png)
