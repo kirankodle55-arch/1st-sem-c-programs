@@ -3,7 +3,7 @@
 int main() {
     int rows, i, space, star;
 
-    printf("Enter number of rows (half-diamond): ")
+    printf("Enter number of rows (half-diamond): ");
     scanf("%d", &rows);
 
   
