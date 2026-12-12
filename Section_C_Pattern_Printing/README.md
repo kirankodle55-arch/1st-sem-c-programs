@@ -14,3 +14,6 @@
 
 ### 5. Diamond Star Pattern
 ![Diamond Star Pattern Output](5.2_diamond_pattern_output.png)
+
+### 6. Hollow Square Star Pattern
+![Hollow Square Pattern Output](6.2_hollow_square_pattern_output.png)
