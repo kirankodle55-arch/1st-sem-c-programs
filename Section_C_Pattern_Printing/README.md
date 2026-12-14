@@ -18,4 +18,4 @@
 ### 6. Hollow Square Star Pattern
 ![Hollow Square Pattern Output](6.2_hollow_square_pattern_output.png)
 ### 7. Pascal's Triangle Pattern
-![Pascal's Triangle Output](7.2_pascals_triangle_output.png)
+![Pascal's Triangle Output](7.2_pascals_triangle_output.jpg)
