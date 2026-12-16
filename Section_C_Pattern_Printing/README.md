@@ -19,3 +19,6 @@
 ![Hollow Square Pattern Output](6.2_hollow_square_pattern_output.png)
 ### 7. Pascal's Triangle Pattern
 ![Pascal's Triangle Output](7.2_pascals_triangle_output.jpg)
+
+### 8. Alphabet Triangle Pattern
+![Alphabet Triangle Output](8.2_alphabet_triangle_output.png)
