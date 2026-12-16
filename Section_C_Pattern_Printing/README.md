@@ -22,3 +22,28 @@
 
 ### 8. Alphabet Triangle Pattern
 ![Alphabet Triangle Output](8.2_alphabet_triangle_output.png)
+### 9. Binary (0-1) Alternating Triangle Pattern
+![Binary Triangle Output](9.2_binary_triangle_output.png)
+
+**Sample Output (rows = 5):**
+```text
+Enter number of rows: 5
+1 
+0 1 
+1 0 1 
+0 1 0 1 
+1 0 1 0 1 
+```
+
+### 10. Palindromic Number Pyramid Pattern
+![Number Pyramid Output](10.2_number_pyramid_output.png)
+
+**Sample Output (rows = 5):**
+```text
+Enter number of rows: 5
+        1 
+      1 2 1 
+    1 2 3 2 1 
+  1 2 3 4 3 2 1 
+1 2 3 4 5 4 3 2 1 
+```
