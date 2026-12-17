@@ -39,3 +39,5 @@
 
 ### 10. Palindromic Number Pyramid Pattern
 ![Number Pyramid Output](10.2_number_pyramid_output.png)
+### 11. Inverted Centered Pyramid Pattern
+![Inverted Centered Pyramid Output](11.2_inverted_centered_pyramid_output.png)
