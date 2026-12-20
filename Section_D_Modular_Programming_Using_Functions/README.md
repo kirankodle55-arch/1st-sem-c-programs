@@ -9,8 +9,4 @@
 ### 3. Factorial Calculation using Function (Q15)
 ![Factorial Calculation Output](03.2_factorial_function_output.png)
 
-### 4. GCD and LCM using Function (Q16)
-![GCD and LCM Output](04.2_gcd_and_lcm_function_output.png)
 
-### 5. Celsius to Fahrenheit Conversion using Function (Q17)
-![Celsius to Fahrenheit Output](05.2_celsius_to_fahrenheit_function_output.png)
